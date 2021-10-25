@@ -3,6 +3,7 @@
 Welcome to the ARViz wiki!
 
 The scripts folder contains most of the core components of ARviz.
+You will find documentation on the navigation bar on the right hand side.
 
 ## Default Plugins
 
