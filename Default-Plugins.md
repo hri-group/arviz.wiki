@@ -1,5 +1,3 @@
-# Default Plugins
-
 Default Plugins contains code which manipulate the visual elements received from the ROS side.
 
 For a display, two scripts are needed:
