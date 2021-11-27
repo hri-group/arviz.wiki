@@ -42,20 +42,24 @@ Codes for helper functions are placed here, if you want to add additional helper
 
 Prefab code creates a mean to manipulate the pre-defined prefab, for example, ArrowManipulation changes the dimensions of the arrow. It also provides a method to manipulate an arrow using a Marker ROS message.  
 Any code that is attached to prefabs that are used to manipulate them are placed in this folder.
+
 [PrefabsCodes folder](https://github.com/hri-group/arviz/tree/master/Assets/Scripts/PrefabsCodes)  
 
 ## Utils
 
 Folder for codes that don't fall into any of the categories above or codes that running in the background.
+
 [Utils folder](https://github.com/hri-group/arviz/tree/master/Assets/Scripts/Utils)  
 
 
 ## Vuforia
 
 CustomVuforiaBehavior that we implemented for our one-off calibration with QR code marker. Future localisation behavior will be put into this folder. 
+
 [Vuforia folder](https://github.com/hri-group/arviz/tree/master/Assets/Scripts/Vuforia)  
 
 ## Robot URDF Import
 
-This is how URDF-defined robots are imported into ARviz 
+This is how URDF-defined robots are imported into ARviz.
+
 [Link to instructions](https://github.com/hri-group/arviz/tree/master/Assets/Robot URDFs)  
