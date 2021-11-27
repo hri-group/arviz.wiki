@@ -62,4 +62,4 @@ CustomVuforiaBehavior that we implemented for our one-off calibration with QR co
 
 This is how URDF-defined robots are imported into ARviz.
 
-[Link to instructions](https://github.com/hri-group/arviz/tree/master/Assets/Robot URDFs)  
+[Link to instructions](https://github.com/hri-group/arviz/tree/master/Assets/RobotURDFs)  
